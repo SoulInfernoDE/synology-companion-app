@@ -1,11 +1,10 @@
-# Syno Companion
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/logo-dark.de.svg">
-    <img src="assets/branding/logo-light.de.svg" alt="Syno Companion" width="420">
-  </picture>
+  <img src="assets/branding/icon.svg" width="128" alt="Logo von Syno Companion">
 </p>
+
+<h1 align="center">Syno Companion</h1>
+
+<p align="center">für Synology-NAS · inoffiziell</p>
 
 > Deutsche Fassung. Englisches Original: [README.md](README.md)
 
