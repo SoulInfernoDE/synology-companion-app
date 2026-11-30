@@ -1,8 +1,8 @@
+<h1 align="center">Syno Companion</h1>
+
 <p align="center">
   <img src="assets/branding/icon.svg" width="128" alt="Logo von Syno Companion">
 </p>
-
-<h1 align="center">Syno Companion</h1>
 
 <p align="center">für Synology-NAS · inoffiziell</p>
 
