@@ -17,6 +17,8 @@ ignore = [
   { id = "RUSTSEC-2026-0370", reason = "zvariant merged into zbus 6; via single-instance and keyring" },
   { id = "RUSTSEC-2026-0371", reason = "zbus_names merged into zbus 6; via single-instance and keyring" },
   { id = "RUSTSEC-2026-0372", reason = "zvariant_derive merged into zbus 6; via single-instance and keyring" },
+  # Unmaintained, not vulnerable: russh-util still uses chrono. Remove once russh has moved.
+  { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained; via russh-util (russh)" },
 ]
 
 [licenses]
